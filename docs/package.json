@@ -19,11 +19,11 @@
     "@docusaurus/core": "^3.10.0",
     "@docusaurus/plugin-client-redirects": "^3.10.0",
     "@docusaurus/preset-classic": "^3.10.0",
-    "@mdx-js/react": "^3.0.0",
+    "@mdx-js/react": "npm:@unabandoned/mdx-react@^4.0.0",
     "clsx": "^2.0.0",
     "docusaurus-lunr-search": "^3.5.0",
     "docusaurus-theme-search-typesense": "^0.26.0",
-    "prism-react-renderer": "^2.3.0",
+    "prism-react-renderer": "npm:@unabandoned/prism-react-renderer@^3.0.0",
     "react": "^18.0.0",
     "react-dom": "^18.0.0"
   },
@@ -50,6 +50,19 @@
     "node": ">=18.0"
   },
   "resolutions": {
-    "tinypool": "^2.1.2"
+    "tinypool": "^2.1.2",
+    "@mdx-js/react": "npm:@unabandoned/mdx-react@^4.0.0",
+    "@svgr/webpack": "npm:@unabandoned/svgr-webpack@^9.0.0",
+    "color-convert": "npm:@unabandoned/color-convert@^3.3.0",
+    "events": "npm:@unabandoned/events@^3.3.8",
+    "file-loader": "npm:@unabandoned/file-loader@^7.0.0",
+    "null-loader": "npm:@unabandoned/null-loader@^5.0.0",
+    "prism-react-renderer": "npm:@unabandoned/prism-react-renderer@^3.0.0",
+    "readable-stream": "npm:@unabandoned/readable-stream@^4.9.0",
+    "send": "npm:@unabandoned/send@^2.1.0",
+    "serve-static": "npm:@unabandoned/serve-static@^4.0.0",
+    "string_decoder": "npm:@unabandoned/string_decoder@^1.4.4",
+    "url-loader": "npm:@unabandoned/url-loader@^5.0.0",
+    "xml-js": "npm:@unabandoned/xml-js@^3.0.0"
   }
 }
