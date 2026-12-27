@@ -83,7 +83,9 @@
   ],
   "packageManager": "yarn@1.22.22",
   "resolutions": {
-    "tar": "^7.5.19",
+    "**/child-process-promise/cross-spawn": "^7.1.2",
+    "tar": "^7.5.24",
+    "websocket-driver": "^0.8.3",
     "JSONStream": "npm:@unabandoned/jsonstream@^1.4.4",
     "asn1.js": "npm:@unabandoned/asn1.js@^5.5.2",
     "assert": "npm:@unabandoned/assert@^2.2.2",
